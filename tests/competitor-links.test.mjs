@@ -39,3 +39,10 @@ test('reviewed study citations remain allowed without opening commercial pages',
     assert.equal(findForbiddenLinks(`<a href="${href}">Offer</a>`, '/blog/research/').length, 1, href);
   }
 });
+
+test('only the HTTPS entry point of the Caresse web app is approved', () => {
+  assert.deepEqual(findForbiddenLinks('<a href="https://web.caresse.app/">Caresse</a>'), []);
+  for (const href of ['http://web.caresse.app/', 'https://web.caresse.app/redirect', 'https://other.caresse.app/']) {
+    assert.equal(findForbiddenLinks(`<a href="${href}">App</a>`).length, 1, href);
+  }
+});

@@ -54,6 +54,8 @@ export function validateContent(root = process.cwd()) {
       else if (block.type === 'container') {
         if (!['main', 'article', 'section', 'div'].includes(block.tag) || !Array.isArray(block.blocks)) fail(page, 'invalid container');
         validateBlocks(block.blocks);
+      } else if (block.type === 'web-app') {
+        if (page.family !== 'download') fail(page, 'unexpected web app option');
       } else if (block.type === 'element') {
         if (!/^[a-z][a-z0-9-]*$/.test(block.tag ?? '') || typeof block.html !== 'string') fail(page, 'invalid content element');
       } else if (block.type === 'text') {

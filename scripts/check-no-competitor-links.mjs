@@ -28,6 +28,7 @@ function allowedDestination(url) {
   const host = url.hostname.toLowerCase().replace(/\.$/, '').replace(/^www\./, '');
   if (ownHosts.has(host)) return true;
   if (url.protocol !== 'https:') return false;
+  if (url.href === 'https://web.caresse.app/') return true;
   if (host === 'apps.apple.com') return /\/id6758887086\/?$/.test(url.pathname);
   if (host === 'play.google.com') return url.pathname === '/store/apps/details' && url.searchParams.get('id') === 'studio.mokuton.caresse';
   if (socialProfiles.has(host)) return ownPath(url.pathname, socialProfiles.get(host));

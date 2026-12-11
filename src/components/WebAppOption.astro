@@ -1,0 +1,40 @@
+---
+const { locale, position } = Astro.props;
+const available = import.meta.env.WEB_APP_ENABLED === 'true';
+const labels = {
+  fr: ['Version web bientôt disponible', 'Essayer la version web sans installation'],
+  en: ['Web version coming soon', 'Try the web version without installing anything'],
+  es: ['Versión web próximamente', 'Probar la versión web sin instalar nada'],
+  pt: ['Versão web em breve', 'Experimentar a versão web sem instalar nada'],
+  de: ['Webversion bald verfügbar', 'Webversion ohne Installation ausprobieren'],
+};
+const [soon, open] = labels[locale];
+---
+<div class="web-app-option">
+  {available
+    ? <a href="https://web.caresse.app/" data-umami-event="web_app_click" data-umami-event-position={position} data-umami-event-locale={locale}>{open}</a>
+    : <span>{soon}</span>}
+</div>
+
+<style>
+  .web-app-option {
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-secondary, #5d5d7a);
+  }
+  .web-app-option a {
+    display: inline-block;
+    padding: 10px 0;
+    color: var(--primary, #5d3d8c);
+    font-size: clamp(1rem, 4.5vw, 1.125rem);
+    font-weight: 700;
+    text-wrap: balance;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  .web-app-option a:hover { text-decoration-thickness: 2px; }
+  .web-app-option span { display: inline-block; padding: 10px 0; }
+  :global(.hero) .web-app-option, :global(.card) .web-app-option { margin-top: 8px; }
+  .web-app-option + :global(.hero-badge) { margin-top: 12px; }
+</style>

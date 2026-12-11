@@ -42,6 +42,12 @@ Le FR est servi depuis la racine (`/`, `/for-couples/`, ...) et l'EN depuis `/en
 
 **Toute modification d'une page FR doit être propagée à la page EN équivalente** (et inversement) : contenu visible, `<title>`/`<meta>`/`og:*`/`twitter:*`, JSON-LD, liens internes, images `screens/`, hreflang, canonical, et `sitemap.xml`. Voir `# CLAUDE.md` pour le détail complet du mapping et des points de synchronisation.
 
+## Accès à la version web
+
+Par défaut, le site annonce la version web sans lien. Pour ouvrir l’accès, définir la variable de dépôt GitHub Actions `WEB_APP_ENABLED` à `true`, puis relancer le déploiement Pages. Pour revenir à l’annonce, retirer la variable et redéployer. Prévisualisation locale avec `WEB_APP_ENABLED=true npm run dev`.
+
+Les boutons et redirections mobiles restent prioritaires. Le lien vers https://web.caresse.app/ apparaît après les stores sur l’accueil et la page de téléchargement, ainsi que dans le pied de page partagé des autres pages. Umami distingue les événements `web_app_click` (position et langue) des événements `store_click`.
+
 ## Déploiement
 
 Node 24 est utilisé dans la CI. Installer les dépendances avec `npm ci`, puis :
