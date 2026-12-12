@@ -62,7 +62,11 @@ def check_page(tab, base, data, profile, width, errors):
     expected_store = "play.google.com" if profile == "android" else "apps.apple.com"
     for link in tab.locator("a[data-store-auto]").all():
         target = link.get_attribute("href")
-        assert target.startswith(f"https://{expected_store}/"), (path, target)
+        if profile == "desktop" and tab.locator("#download-choice").count() and "Macintosh" not in tab.evaluate("navigator.userAgent"):
+            assert target == "/de/download/", (path, target)
+            assert link.get_attribute("aria-haspopup") == "dialog", path
+        else:
+            assert target.startswith(f"https://{expected_store}/"), (path, target)
 
     # All language segments must fit in the narrow viewport.
     for link in tab.locator("header a[hreflang]").all():
@@ -137,7 +141,7 @@ def check_german_iphone_store(browser, base, intercept):
     popup.close()
     tab.evaluate("scrollTo(0, document.body.scrollHeight / 2)")
     tab.wait_for_timeout(400)
-    assert_german_store(tab.locator(".mobile-store-cta a").get_attribute("href"))
+    assert_german_store(tab.locator(".mobile-store-cta > a").get_attribute("href"))
     tab.goto(base + "/de/download/", wait_until="networkidle")
     assert_german_store(tab.url)
     context.close()
@@ -205,7 +209,7 @@ def main():
                     tab.goto(base + "/de/fuer-paare/", wait_until="networkidle")
                     tab.evaluate("scrollTo(0, document.body.scrollHeight / 2)")
                     tab.wait_for_timeout(400)
-                    sticky = tab.locator(".mobile-store-cta a")
+                    sticky = tab.locator(".mobile-store-cta > a")
                     assert sticky.count() == 1
                     assert sticky.get_attribute("href").startswith("https://play.google.com/")
                 context.close()

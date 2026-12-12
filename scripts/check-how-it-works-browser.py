@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = (ROOT / "dist").resolve()
 ARTIFACTS = ROOT / "artifacts/how-it-works"
 PROFILES = [
-    ("desktop", {"viewport": {"width": 1440, "height": 1000}}),
+    ("desktop", {"viewport": {"width": 1440, "height": 1000}, "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}),
+    ("mac", {"viewport": {"width": 1440, "height": 1000}, "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"}),
     ("above-breakpoint", {"viewport": {"width": 641, "height": 960}}),
     ("at-breakpoint", {"viewport": {"width": 640, "height": 960}}),
     ("iphone", {
@@ -99,10 +100,27 @@ def main():
                 assert not tab.evaluate("document.documentElement.scrollWidth > document.documentElement.clientWidth"), (path, "overflow")
                 assert not errors, (path, errors)
                 store = "play.google.com" if profile == "android" else "apps.apple.com"
-                for link in tab.locator("a.cta-pink").all():
-                    assert urlparse(link.get_attribute("href")).hostname == store, (path, profile)
+                primary = tab.locator("#hero-cta")
+                web = tab.locator("#download-choice").count() > 0
+                if web:
+                    for region in [".hero", ".cta-section", ".mobile-store-cta"]:
+                        option = tab.locator(region + " .web-app-option a")
+                        assert option.count() == 1 and option.get_attribute("href") == "https://web.caresse.app/", (path, region)
+                if web and profile == "desktop":
+                    assert primary.get_attribute("aria-haspopup") == "dialog"
+                    primary.click()
+                    dialog = tab.locator("dialog[open]")
+                    assert dialog.locator(".web-app-option a").is_visible()
+                    assert dialog.locator('a[href^="https://play.google.com/"]').is_visible()
+                    primary = dialog.locator('a[href^="https://apps.apple.com/"]')
+                elif profile in ["iphone", "android", "mac"] or not web:
+                    for link in tab.locator("a.cta-pink").all():
+                        assert urlparse(link.get_attribute("href")).hostname == store, (path, profile)
+                elif primary.get_attribute("aria-haspopup") == "dialog":
+                    primary.click()
+                    primary = tab.locator('dialog[open] a[href^="https://apps.apple.com/"]')
                 with context.expect_page() as opened:
-                    tab.locator("#hero-cta").click()
+                    primary.click()
                 popup = opened.value
                 popup.wait_for_url("https://" + store + "/**")
                 destination = urlparse(popup.url)
@@ -111,6 +129,9 @@ def main():
                 else:
                     assert "id6758887086" in destination.path, popup.url
                 popup.close()
+                if tab.locator("dialog[open]").count():
+                    tab.keyboard.press("Escape")
+                    assert not tab.locator("dialog[open]").count()
                 if locale == "fr" and profile in ["desktop", "android"]:
                     tab.locator(".step-detail-card").first.screenshot(path=str(ARTIFACTS / f"step-{profile}.png"))
                 checked += 1

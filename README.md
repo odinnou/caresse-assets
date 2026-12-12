@@ -46,7 +46,9 @@ Le FR est servi depuis la racine (`/`, `/for-couples/`, ...) et l'EN depuis `/en
 
 Par défaut, le site annonce la version web sans lien. Pour ouvrir l’accès, définir la variable de dépôt GitHub Actions `WEB_APP_ENABLED` à `true`, puis relancer le déploiement Pages. Pour revenir à l’annonce, retirer la variable et redéployer. Prévisualisation locale avec `WEB_APP_ENABLED=true npm run dev`.
 
-Les boutons et redirections mobiles restent prioritaires. Le lien vers https://web.caresse.app/ apparaît après les stores sur l’accueil et la page de téléchargement, ainsi que dans le pied de page partagé des autres pages. Umami distingue les événements `web_app_click` (position et langue) des événements `store_click`.
+Les boutons de téléchargement ouvrent directement Google Play sur Android et l’App Store sur iOS, iPadOS et macOS. Les badges des stores gardent leur destination sur tous les appareils. Lorsque le web est activé, les autres plateformes proposent les deux stores puis la version web dans une boîte de dialogue. La page de téléchargement localisée sert de repli.
+
+Le lien vers https://web.caresse.app/ apparaît sous chaque groupe de téléchargement, dans la barre fixe mobile et dans le pied de page partagé. Umami distingue `web_app_click` (position et langue) de `store_click`. Ouvrir le choix des plateformes ne compte pas comme un clic store.
 
 ## Déploiement
 

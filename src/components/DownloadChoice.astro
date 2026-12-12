@@ -1,0 +1,65 @@
+---
+import WebAppOption from './WebAppOption.astro';
+import routes from '../data/routes.json';
+import stores from '../data/stores.json';
+
+const { page } = Astro.props;
+const { locale } = page;
+const enabled = import.meta.env.WEB_APP_ENABLED === 'true' && page.sitemap !== false;
+const [title, close, shortLabel] = {
+  fr: ['Comment utiliser Caresse ?', 'Fermer', 'Essayer sans installation'],
+  en: ['How would you like to use Caresse?', 'Close', 'Try without installing'],
+  es: ['¿Cómo quieres usar Caresse?', 'Cerrar', 'Probar sin instalar'],
+  pt: ['Como você quer usar o Caresse?', 'Fechar', 'Experimentar sem instalar'],
+  de: ['Wie möchtest du Caresse nutzen?', 'Schließen', 'Ohne Installation testen'],
+}[locale];
+---
+{enabled && <template id="download-choice" data-path={routes.download[locale].path} data-short-label={shortLabel}>
+  <dialog aria-labelledby="download-title">
+    <form method="dialog"><button aria-label={close}>×</button></form>
+    <h2 id="download-title">{title}</h2>
+    <a class="store-choice" href={stores.ios[locale]} target="_blank" rel="noopener" data-cta-position="chooser">App Store</a>
+    <a class="store-choice" href={stores.android} target="_blank" rel="noopener" data-cta-position="chooser">Google Play</a>
+    <WebAppOption locale={locale} position="chooser" />
+  </dialog>
+</template>}
+
+<style>
+  dialog {
+    margin: auto;
+    box-sizing: border-box;
+    width: min(420px, 92vw);
+    padding: 48px 24px 28px;
+    border: 0;
+    border-radius: 24px;
+    color: #1a1a2e;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 20px 60px #21173538;
+  }
+  dialog::backdrop { background: #1a102c99; }
+  dialog button {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    width: 44px;
+    height: 44px;
+    font-size: 1.65rem;
+    color: #5d3d8c;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+  dialog h2 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 12px; }
+  .store-choice {
+    display: block;
+    margin-top: 12px;
+    padding: 14px;
+    border-radius: 14px;
+    background: var(--grad-pink, #7148aa);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .store-choice:hover { filter: brightness(0.94); }
+</style>

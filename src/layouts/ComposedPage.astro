@@ -1,6 +1,7 @@
 ---
 import '../styles/translations.css';
 import HeadElements from '../components/HeadElements.astro';
+import DownloadChoice from '../components/DownloadChoice.astro';
 import PageBlocks from '../components/PageBlocks.astro';
 import routes from '../data/routes.json';
 const { page } = Astro.props;
@@ -9,5 +10,8 @@ const route = routes[page.family][page.locale];
 <!DOCTYPE html>
 <html {...page.htmlAttrs}>
   <head><HeadElements page={page} route={route} /></head>
-  <body {...page.bodyAttrs}><PageBlocks blocks={page.blocks} locale={page.locale} alternates={route.alternates} /></body>
+  <body {...page.bodyAttrs}>
+    <PageBlocks blocks={page.blocks} locale={page.locale} alternates={route.alternates} />
+    <DownloadChoice page={page} />
+  </body>
 </html>
