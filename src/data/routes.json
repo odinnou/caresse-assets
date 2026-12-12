@@ -3460,5 +3460,62 @@
         "x-default": "/vs-adesira/"
       }
     }
+  },
+  "blog-distance": {
+    "fr": {
+      "path": "/blog/jeux-couple-a-distance/",
+      "alternates": {
+        "fr": "/blog/jeux-couple-a-distance/",
+        "en": "/en/blog/long-distance-couples-games/",
+        "es": "/es/blog/juegos-de-pareja-a-distancia/",
+        "pt": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+        "de": "/de/blog/spiele-fuer-fernbeziehungen/",
+        "x-default": "/blog/jeux-couple-a-distance/"
+      }
+    },
+    "en": {
+      "path": "/en/blog/long-distance-couples-games/",
+      "alternates": {
+        "fr": "/blog/jeux-couple-a-distance/",
+        "en": "/en/blog/long-distance-couples-games/",
+        "es": "/es/blog/juegos-de-pareja-a-distancia/",
+        "pt": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+        "de": "/de/blog/spiele-fuer-fernbeziehungen/",
+        "x-default": "/blog/jeux-couple-a-distance/"
+      }
+    },
+    "es": {
+      "path": "/es/blog/juegos-de-pareja-a-distancia/",
+      "alternates": {
+        "fr": "/blog/jeux-couple-a-distance/",
+        "en": "/en/blog/long-distance-couples-games/",
+        "es": "/es/blog/juegos-de-pareja-a-distancia/",
+        "pt": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+        "de": "/de/blog/spiele-fuer-fernbeziehungen/",
+        "x-default": "/blog/jeux-couple-a-distance/"
+      }
+    },
+    "pt": {
+      "path": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+      "alternates": {
+        "fr": "/blog/jeux-couple-a-distance/",
+        "en": "/en/blog/long-distance-couples-games/",
+        "es": "/es/blog/juegos-de-pareja-a-distancia/",
+        "pt": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+        "de": "/de/blog/spiele-fuer-fernbeziehungen/",
+        "x-default": "/blog/jeux-couple-a-distance/"
+      }
+    },
+    "de": {
+      "path": "/de/blog/spiele-fuer-fernbeziehungen/",
+      "alternates": {
+        "fr": "/blog/jeux-couple-a-distance/",
+        "en": "/en/blog/long-distance-couples-games/",
+        "es": "/es/blog/juegos-de-pareja-a-distancia/",
+        "pt": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+        "de": "/de/blog/spiele-fuer-fernbeziehungen/",
+        "x-default": "/blog/jeux-couple-a-distance/"
+      }
+    }
   }
 }

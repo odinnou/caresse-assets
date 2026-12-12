@@ -44,3 +44,17 @@ test('an inline app without an identifier gets the common identity, without decl
   assert.equal(page.inLanguage, 'de');
   assert.ok(!page.about.inLanguage.includes('de'));
 });
+
+test('localized home pages share one website without changing the page or app URL', () => {
+  for (const locale of ['fr', 'en', 'es', 'pt', 'de']) {
+    const url = locale === 'fr' ? 'https://caresse.app/' : `https://caresse.app/${locale}/`;
+    const page = { '@type': 'WebPage', url, inLanguage: locale, about: app };
+    if (locale === 'pt') page.isPartOf = { '@type': 'WebSite', name: 'Caresse', url };
+    const [compiled] = compileSchemas({ family: 'home', schemas: [page] });
+    assert.equal(compiled.url, url);
+    assert.equal(compiled.inLanguage, locale);
+    assert.equal(compiled.isPartOf['@id'], 'https://caresse.app/#website');
+    assert.equal(compiled.isPartOf.url, 'https://caresse.app/');
+    assert.equal(compiled.about['@id'], 'https://caresse.app/#app');
+  }
+});

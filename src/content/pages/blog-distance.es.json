@@ -1,0 +1,343 @@
+{
+  "id": "blog-distance.es",
+  "family": "blog-distance",
+  "locale": "es",
+  "path": "/es/blog/juegos-de-pareja-a-distancia/",
+  "htmlAttrs": {
+    "lang": "es",
+    "data-analytics-variant": "blog-distance-v1"
+  },
+  "bodyAttrs": {},
+  "title": "3 juegos de pareja a distancia por mensaje o teléfono | Caresse",
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "content": "Adivinad un recuerdo, elegid vuestra próxima cita o improvisad un relato. Tres juegos de pareja a distancia sin cámara, incluso con horarios distintos."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "author",
+      "content": "Studio Mokuton"
+    },
+    {
+      "name": "theme-color",
+      "content": "#5D3D8C"
+    },
+    {
+      "name": "format-detection",
+      "content": "telephone=no"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:url",
+      "content": "https://caresse.app/es/blog/juegos-de-pareja-a-distancia/"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Caresse"
+    },
+    {
+      "property": "og:title",
+      "content": "3 juegos de pareja a distancia por mensaje o teléfono | Caresse"
+    },
+    {
+      "property": "og:description",
+      "content": "Adivinad un recuerdo, elegid vuestra próxima cita o improvisad un relato. Tres juegos de pareja a distancia sin cámara, incluso con horarios distintos."
+    },
+    {
+      "property": "og:image",
+      "content": "https://caresse.app/og-image-en.png"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "3 juegos de pareja a distancia por mensaje o teléfono | Caresse"
+    },
+    {
+      "property": "og:locale",
+      "content": "es_ES"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "pt_BR"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "fr_FR"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "en_US"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "3 juegos de pareja a distancia por mensaje o teléfono | Caresse"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Adivinad un recuerdo, elegid vuestra próxima cita o improvisad un relato. Tres juegos de pareja a distancia sin cámara, incluso con horarios distintos."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://caresse.app/og-image-en.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "3 juegos de pareja a distancia por mensaje o teléfono | Caresse"
+    }
+  ],
+  "links": [
+    {
+      "rel": "icon",
+      "type": "image/x-icon",
+      "href": "/favicon.ico"
+    },
+    {
+      "rel": "icon",
+      "type": "image/png",
+      "sizes": "32x32",
+      "href": "/favicon-32.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "/apple-touch-icon.png"
+    },
+    {
+      "rel": "icon",
+      "type": "image/png",
+      "sizes": "192x192",
+      "href": "/favicon-192.png"
+    },
+    {
+      "rel": "sitemap",
+      "type": "application/xml",
+      "title": "Sitemap",
+      "href": "https://caresse.app/sitemap.xml"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://developer.apple.com"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://play.google.com"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://mokuton.studio"
+    }
+  ],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "3 juegos de pareja a distancia por mensaje o teléfono",
+      "description": "Adivinad un recuerdo, elegid vuestra próxima cita o improvisad un relato. Tres juegos de pareja a distancia sin cámara, incluso con horarios distintos.",
+      "url": "https://caresse.app/es/blog/juegos-de-pareja-a-distancia/",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "es",
+      "image": "https://caresse.app/og-image-en.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Studio Mokuton",
+        "url": "https://mokuton.studio/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Studio Mokuton",
+        "url": "https://mokuton.studio/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caresse.app/es/blog/juegos-de-pareja-a-distancia/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": {
+        "block": "faq"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Caresse",
+          "item": "https://caresse.app/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://caresse.app/es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Juegos de pareja a distancia",
+          "item": "https://caresse.app/es/blog/juegos-de-pareja-a-distancia/"
+        }
+      ]
+    }
+  ],
+  "styles": [
+    "article-0fe9a0f5.css"
+  ],
+  "headScripts": [
+    "<script defer src=\"https://cloud.umami.is/script.js\" data-website-id=\"4a1be662-e78b-4d4e-8a5d-c5791756a46a\" data-domains=\"caresse.app\"></script>",
+    "<script defer src=\"/umami-store-tracking.js\"></script>",
+    "<script src=\"/mobile-store-cta.js\" defer></script>"
+  ],
+  "blocks": [
+    {
+      "type": "html",
+      "file": "blog-distance.es/00"
+    },
+    {
+      "type": "intro",
+      "attrs": {
+        "class": "article-hero"
+      },
+      "children": [
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "eyebrow"
+          },
+          "html": "Parejas adultas"
+        },
+        {
+          "tag": "h1",
+          "attrs": {},
+          "html": "3 juegos de pareja a distancia por mensaje o teléfono"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "article-meta"
+          },
+          "html": "2 min de lectura"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "article-intro"
+          },
+          "html": "«¿Prefieres que te cuente un recuerdo nuestro o que me invente nuestro próximo encuentro?». Enviad esta pregunta para empezar. Si a los dos os apetece jugar, elegid el formato que mejor os venga hoy."
+        }
+      ]
+    },
+    {
+      "type": "markdown",
+      "file": "blog-distance.es/01"
+    },
+    {
+      "type": "faq",
+      "prefix": "<section class=\"faq\">\n        <div class=\"faq-inner\">\n            <p class=\"section-label\">Preguntas frecuentes</p>\n            <h2>Juegos de pareja a distancia</h2>\n            ",
+      "suffix": "\n        </div>\n    </section>",
+      "attrs": {
+        "class": "faq-list"
+      },
+      "items": [
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "¿Podemos escuchar Caresse a distancia de forma sincronizada?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "La reproducción sincronizada en dos dispositivos aún no está disponible en Caresse. Podéis jugar por teléfono o por mensaje y dejar la escucha en pareja para vuestro próximo encuentro."
+            }
+          ]
+        },
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "¿Y si vivimos en zonas horarias distintas?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "Probad el juego de las pistas. Enviad la primera antes de dormir y esperad una respuesta antes de dar la siguiente. Acordad que no hay prisa por contestar."
+            }
+          ]
+        },
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "¿Se puede jugar sin grabar la voz?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "Contad el relato durante una llamada o escribid una frase por turno. Decidid qué queréis mantener en privado y pedid permiso antes de grabar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "file": "blog-distance.es/02"
+    }
+  ],
+  "footer": [
+    "footer.es.logo",
+    "footer.es.navigation",
+    "footer.es.links",
+    "footer.es.social",
+    "footer.es.copy"
+  ],
+  "scripts": [
+    "<script>\n        (function () {\n            if (/Android/i.test(navigator.userAgent)) {\n                var cta = document.getElementById('hero-cta');\n                if (cta) cta.href = \"https://play.google.com/store/apps/details?id=studio.mokuton.caresse\";\n            }\n        })();\n    </script>"
+  ],
+  "header": "header.es",
+  "footerAttrs": {},
+  "beforeHeader": "<a href=\"#main\" class=\"skip-link\">Ir al contenido principal</a>"
+}

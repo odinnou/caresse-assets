@@ -13,7 +13,7 @@
   "bodyAttrs": {
     "class": "lang-fr"
   },
-  "title": "Pas le temps pour l'intimité ? Retrouver l'intimité en couple quand on manque de temps",
+  "title": "Retrouver l’intimité en couple quand le temps manque | Caresse",
   "meta": [
     {
       "charset": "UTF-8"
@@ -24,7 +24,7 @@
     },
     {
       "name": "description",
-      "content": "Manque de temps en couple, enfants, fatigue : comment retrouver de l'intimité sans y passer la soirée. Sessions audio guidées par l'IA, en général 25 à 35 minutes."
+      "content": "Entre travail, enfants et fatigue, comment garder un moment pour votre couple ? Préparez une séance audio à deux, en général de 25 à 35 minutes."
     },
     {
       "name": "robots",
@@ -56,11 +56,11 @@
     },
     {
       "property": "og:title",
-      "content": "Caresse pour les couples débordés, Retrouvez l'intimité"
+      "content": "Retrouver l’intimité en couple quand le temps manque | Caresse"
     },
     {
       "property": "og:description",
-      "content": "Un rituel audio intime guidé par l'IA pour les couples qui manquent de temps. Quand vous avez enfin un moment, rendez-le mémorable."
+      "content": "Entre travail, enfants et fatigue, comment garder un moment pour votre couple ? Préparez une séance audio à deux, en général de 25 à 35 minutes."
     },
     {
       "property": "og:image",
@@ -100,11 +100,11 @@
     },
     {
       "name": "twitter:title",
-      "content": "Caresse pour les couples débordés"
+      "content": "Retrouver l’intimité en couple quand le temps manque | Caresse"
     },
     {
       "name": "twitter:description",
-      "content": "Pas besoin de planifier des heures. Caresse crée un moment d'intimité quand vous avez enfin le temps."
+      "content": "Entre travail, enfants et fatigue, comment garder un moment pour votre couple ? Préparez une séance audio à deux, en général de 25 à 35 minutes."
     },
     {
       "name": "twitter:image",
@@ -168,8 +168,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "name": "Caresse pour les couples débordés",
-      "description": "Comment retrouver de l'intimité en couple quand on manque de temps : enfants, travail, fatigue et créneaux courts. Expérience audio guidée par l'IA, en général 25 à 35 minutes.",
+      "name": "Retrouver l’intimité en couple quand le temps manque | Caresse",
+      "description": "Entre travail, enfants et fatigue, comment garder un moment pour votre couple ? Préparez une séance audio à deux, en général de 25 à 35 minutes.",
       "url": "https://caresse.app/for-busy-couples/",
       "inLanguage": "fr",
       "isPartOf": {
@@ -229,7 +229,8 @@
             "item": "https://caresse.app/for-busy-couples/"
           }
         ]
-      }
+      },
+      "dateModified": "2026-12-12"
     }
   ],
   "styles": [
@@ -515,12 +516,12 @@
         {
           "tag": "h1",
           "attrs": {},
-          "html": "Pas le temps ?<br><em>Caresse s'en charge.</em>"
+          "html": "Peu de temps ?<br><em>Un moment à deux.</em>"
         },
         {
           "tag": "p",
           "attrs": {},
-          "html": "Travail, enfants, fatigue, l'intimité est souvent la première chose qu'on met de côté. Caresse crée un rituel simple et guidé pour les couples dont le quotidien est chargé : minimal à configurer, maximum à ressentir."
+          "html": "Quand la journée se termine, demandez-vous si vous avez envie de parler, de vous reposer ou d’écouter quelque chose ensemble. Pour une séance audio à deux, choisissez à l’avance une ambiance dans Caresse. Comptez en général 25 à 35 minutes et arrêtez quand vous le souhaitez."
         },
         {
           "tag": "div",

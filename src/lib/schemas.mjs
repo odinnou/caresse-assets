@@ -1,6 +1,14 @@
 import { parseFragment } from 'parse5';
 import product from '../data/product.json' with { type: 'json' };
 
+// All language editions belong to one site, distinct from the mobile app.
+const website = {
+  '@type': 'WebSite',
+  '@id': new URL('#website', product.url).href,
+  name: product.name,
+  url: product.url,
+};
+
 const textContent = (node) => node.nodeName === '#text' ? node.value : (node.childNodes ?? []).map(textContent).join('');
 const plainText = (html) => textContent(parseFragment(html)).trim();
 
@@ -26,6 +34,12 @@ export function compileSchemas(page) {
     if (Array.isArray(node)) return node.map(compile);
     if (!node || typeof node !== 'object') return node;
     const schema = Object.fromEntries(Object.entries(node).map(([key, value]) => [key, compile(value)]));
+    if (schema['@type'] === 'WebSite' && schema.name === product.name) {
+      Object.assign(schema, website);
+    }
+    if (page.family === 'home' && schema['@type'] === 'WebPage') {
+      schema.isPartOf ??= { ...website };
+    }
     if (appIds.has(schema['@id'])) schema['@id'] = product.id;
     if (isCaresseApp(schema)) {
       schema['@id'] = product.id;

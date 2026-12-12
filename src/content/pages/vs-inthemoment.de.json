@@ -13,7 +13,7 @@
   "bodyAttrs": {
     "class": "lang-en lang-de"
   },
-  "title": "Caresse und InTheMoment – Persönliche Audiofiktion oder Meditation",
+  "title": "InTheMoment-Alternative für intime Hörgeschichten – Caresse",
   "meta": [
     {
       "charset": "UTF-8"
@@ -24,7 +24,7 @@
     },
     {
       "name": "description",
-      "content": "Vergleicht InTheMoment und Caresse: generierte Audios mit euren gesprochenen Vornamen, allein oder zu zweit. Kostenlose Demos, Credits ohne Abo."
+      "content": "Meditation oder eine persönliche Hörgeschichte? Vergleiche InTheMoment und Caresse. Kostenlose Demos, eigene Geschichten mit Credits ohne Abo. Kein deutsches Audio."
     },
     {
       "name": "robots",
@@ -56,11 +56,11 @@
     },
     {
       "property": "og:title",
-      "content": "Caresse und InTheMoment – Audioformate und Modelle vergleichen"
+      "content": "InTheMoment-Alternative für intime Hörgeschichten – Caresse"
     },
     {
       "property": "og:description",
-      "content": "Vergleicht InTheMoment und Caresse: generierte Audios mit euren gesprochenen Vornamen, allein oder zu zweit. Kostenlose Demos, Credits ohne Abo."
+      "content": "Meditation oder eine persönliche Hörgeschichte? Vergleiche InTheMoment und Caresse. Kostenlose Demos, eigene Geschichten mit Credits ohne Abo. Kein deutsches Audio."
     },
     {
       "property": "og:image",
@@ -76,7 +76,7 @@
     },
     {
       "property": "og:image:alt",
-      "content": "Caresse und InTheMoment – KI-Audioansätze im Vergleich"
+      "content": "InTheMoment-Alternative für intime Hörgeschichten – Caresse"
     },
     {
       "property": "og:locale",
@@ -100,11 +100,11 @@
     },
     {
       "name": "twitter:title",
-      "content": "Caresse und InTheMoment – Demos und Bezahlmodelle"
+      "content": "InTheMoment-Alternative für intime Hörgeschichten – Caresse"
     },
     {
       "name": "twitter:description",
-      "content": "Vergleicht InTheMoment und Caresse: generierte Audios mit euren gesprochenen Vornamen, allein oder zu zweit. Kostenlose Demos, Credits ohne Abo."
+      "content": "Meditation oder eine persönliche Hörgeschichte? Vergleiche InTheMoment und Caresse. Kostenlose Demos, eigene Geschichten mit Credits ohne Abo. Kein deutsches Audio."
     },
     {
       "name": "twitter:image",
@@ -112,7 +112,7 @@
     },
     {
       "name": "twitter:image:alt",
-      "content": "Caresse und InTheMoment – KI-Audioansätze im Vergleich"
+      "content": "InTheMoment-Alternative für intime Hörgeschichten – Caresse"
     }
   ],
   "links": [
@@ -168,8 +168,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "name": "Caresse und InTheMoment",
-      "description": "Vergleicht InTheMoment und Caresse: generierte Audios mit euren gesprochenen Vornamen, allein oder zu zweit. Kostenlose Demos, Credits ohne Abo.",
+      "name": "InTheMoment-Alternative für intime Hörgeschichten – Caresse",
+      "description": "Meditation oder eine persönliche Hörgeschichte? Vergleiche InTheMoment und Caresse. Kostenlose Demos, eigene Geschichten mit Credits ohne Abo. Kein deutsches Audio.",
       "url": "https://caresse.app/de/vs-inthemoment/",
       "inLanguage": "de",
       "isPartOf": {
@@ -235,7 +235,8 @@
             "item": "https://caresse.app/de/vs-inthemoment/"
           }
         ]
-      }
+      },
+      "dateModified": "2026-12-12"
     }
   ],
   "styles": [
@@ -542,7 +543,7 @@
         {
           "tag": "p",
           "attrs": {},
-          "html": "InTheMoment bietet KI-Meditation und Hypnose im Monatsmodell. Caresse ist ein anderes Format für persönliche Audiofiktion mit kostenlosen Demos auf EN, FR und ES ohne Caresse-Konto. Käufe brauchen ein Apple- oder Google-Konto."
+          "html": "Suchst du eine Stimme zum Meditieren oder eine Geschichte für zwei? InTheMoment bietet Meditation und Hypnose. Bei Caresse kannst du die Stimme mit einer kostenlosen Demo kennenlernen und danach eine Geschichte mit euren Namen erstellen. Die Audios gibt es auf Englisch, Französisch, Spanisch und Portugiesisch."
         },
         {
           "tag": "div",

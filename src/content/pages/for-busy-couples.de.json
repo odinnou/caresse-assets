@@ -13,7 +13,7 @@
   "bodyAttrs": {
     "class": "lang-en lang-de"
   },
-  "title": "Wenig Zeit als Paar? Gemeinsame Momente im vollen Alltag",
+  "title": "Wenig Zeit als Paar? So findet ihr Zeit für Nähe | Caresse",
   "meta": [
     {
       "charset": "UTF-8"
@@ -24,7 +24,7 @@
     },
     {
       "name": "description",
-      "content": "Arbeit, Familie und Müdigkeit: Ideen für gemeinsame Zeit ohne ganzen Abend Vorbereitung. Persönliche KI-Audiosessions mit variabler Länge und vorab wählbaren Einstellungen."
+      "content": "Wie bleibt zwischen Arbeit und Familie Zeit zu zweit? Bereitet eine geführte Audiosession für euch vor. Sie dauert meist 25 bis 35 Minuten."
     },
     {
       "name": "robots",
@@ -56,11 +56,11 @@
     },
     {
       "property": "og:title",
-      "content": "Caresse für Paare mit wenig Zeit – Raum füreinander"
+      "content": "Wenig Zeit als Paar? So findet ihr Zeit für Nähe | Caresse"
     },
     {
       "property": "og:description",
-      "content": "Ein persönliches Audioritual für Paare mit vollem Alltag. Gestaltet den Moment, den ihr gemeinsam wählen möchtet."
+      "content": "Wie bleibt zwischen Arbeit und Familie Zeit zu zweit? Bereitet eine geführte Audiosession für euch vor. Sie dauert meist 25 bis 35 Minuten."
     },
     {
       "property": "og:image",
@@ -100,11 +100,11 @@
     },
     {
       "name": "twitter:title",
-      "content": "Caresse für Paare mit wenig Zeit"
+      "content": "Wenig Zeit als Paar? So findet ihr Zeit für Nähe | Caresse"
     },
     {
       "name": "twitter:description",
-      "content": "Caresse kann einen gemeinsamen Rahmen bieten, wenn ihr beide Zeit und Lust habt."
+      "content": "Wie bleibt zwischen Arbeit und Familie Zeit zu zweit? Bereitet eine geführte Audiosession für euch vor. Sie dauert meist 25 bis 35 Minuten."
     },
     {
       "name": "twitter:image",
@@ -168,8 +168,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "name": "Caresse für Paare mit wenig Zeit",
-      "description": "Gemeinsame Zeit zwischen Arbeit, Familie und Müdigkeit: persönliche KI-Audiosessions mit variabler Dauer und gemeinsam gewählten Einstellungen.",
+      "name": "Wenig Zeit als Paar? So findet ihr Zeit für Nähe | Caresse",
+      "description": "Wie bleibt zwischen Arbeit und Familie Zeit zu zweit? Bereitet eine geführte Audiosession für euch vor. Sie dauert meist 25 bis 35 Minuten.",
       "url": "https://caresse.app/de/paare-mit-wenig-zeit/",
       "inLanguage": "de",
       "isPartOf": {
@@ -229,7 +229,8 @@
             "item": "https://caresse.app/de/paare-mit-wenig-zeit/"
           }
         ]
-      }
+      },
+      "dateModified": "2026-12-12"
     }
   ],
   "styles": [
@@ -519,12 +520,12 @@
         {
           "tag": "h1",
           "attrs": {},
-          "html": "Wenig Zeit?<br><em>Ein gemeinsamer Rahmen kann helfen.</em>"
+          "html": "Wenig Zeit?<br><em>Ein Moment zu zweit.</em>"
         },
         {
           "tag": "p",
           "attrs": {},
-          "html": "Arbeit, Kinder, Müdigkeit: Gemeinsame Zeit kann im Alltag zu kurz kommen. Caresse bietet Paaren einen von einer Stimme getragenen Rahmen mit wenigen Einstellungen und ohne selbst einen ganzen Ablauf planen zu müssen."
+          "html": "Fragt euch nach einem langen Tag, ob ihr reden, ausruhen oder gemeinsam etwas hören möchtet. Für eine geführte Audiosession könnt ihr die Stimmung in Caresse vorab wählen. Eine Session dauert meist 25 bis 35 Minuten. Ihr könnt jederzeit aufhören."
         },
         {
           "tag": "div",

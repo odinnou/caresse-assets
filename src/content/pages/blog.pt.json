@@ -166,6 +166,20 @@
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "headline": "3 brincadeiras para casais a distância por mensagem ou ligação",
+          "description": "Adivinhem uma lembrança, planejem um encontro e inventem uma história por áudio. Três brincadeiras para namorar a distância sem ligar a câmera.",
+          "url": "https://caresse.app/pt/blog/brincadeiras-para-casais-a-distancia/",
+          "image": "https://caresse.app/og-image-en.png",
+          "datePublished": "2026-12-12",
+          "inLanguage": "pt",
+          "author": {
+            "@type": "Organization",
+            "name": "Studio Mokuton",
+            "url": "https://mokuton.studio/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
           "headline": "Sua primeira experiência de áudio íntimo em casal, sem pressão.",
           "description": "Como propor uma primeira escuta íntima em casal, combinar preferências e experimentar sem pressão. Um guia prático da demo à sessão personalizada.",
           "url": "https://caresse.app/pt/blog/primeira-experiencia-audio-intimo-casal/",
@@ -205,8 +219,8 @@
         },
         {
           "@type": "BlogPosting",
-          "headline": "Como reacender a conexão em um relacionamento duradouro",
-          "description": "A rotina não precisa ser definitiva. 7 ideias concretas e realistas, sem pressão nem promessa milagrosa, para trazer de volta o desejo e a surpresa em um relacionamento duradouro.",
+          "headline": "Como reacender a chama no relacionamento – 7 ideias a dois",
+          "description": "Como sair da rotina a dois? Experimente sete ideias para resgatar a intimidade no dia a dia, de pequenas surpresas a uma história em áudio em português.",
           "url": "https://caresse.app/pt/blog/reacender-conexao-casal/",
           "image": "https://caresse.app/og-image-en.png",
           "datePublished": "2026-07-20",
@@ -214,7 +228,8 @@
           "author": {
             "@type": "Organization",
             "name": "Studio Mokuton"
-          }
+          },
+          "dateModified": "2026-12-12"
         },
         {
           "@type": "BlogPosting",
@@ -629,6 +644,14 @@
             {
               "tag": "a",
               "attrs": {
+                "href": "/pt/blog/brincadeiras-para-casais-a-distancia/",
+                "class": "post-card"
+              },
+              "html": "<div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\"><span style=\"font-size:3rem;\" aria-hidden=\"true\">💌</span></div><div class=\"post-card-body\"><div class=\"post-meta\"><span>Casais adultos · 2 min de leitura</span></div><h2>3 brincadeiras para casais a distância por mensagem ou ligação</h2><p>Adivinhem uma lembrança, planejem um encontro e inventem uma história por áudio. Três brincadeiras para namorar a distância sem ligar a câmera.</p><span class=\"post-cta\">Ler o artigo</span></div>"
+            },
+            {
+              "tag": "a",
+              "attrs": {
                 "href": "/pt/blog/masturbacao-sem-pornografia/",
                 "class": "post-card"
               },
@@ -664,7 +687,7 @@
                 "href": "/pt/blog/reacender-conexao-casal/",
                 "class": "post-card"
               },
-              "html": "\n                <div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\">\n                    <span style=\"font-size:3rem;\">🕰️</span>\n                </div>\n                <div class=\"post-card-body\">\n                    <div class=\"post-meta\">\n                        <span>Relacionamentos · 8 min de leitura</span>\n                    </div>\n                    <h2>Como reacender a conexão em um relacionamento duradouro</h2>\n                    <p>7 ideias concretas e realistas, sem pressão nem promessa milagrosa, para trazer de volta o desejo e a surpresa em um relacionamento duradouro.</p>\n                    <span class=\"post-cta\">Ler o artigo</span>\n                </div>\n            "
+              "html": "\n                <div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\">\n                    <span style=\"font-size:3rem;\">🕰️</span>\n                </div>\n                <div class=\"post-card-body\">\n                    <div class=\"post-meta\">\n                        <span>Relacionamentos · 8 min de leitura</span>\n                    </div>\n                    <h2>Como reacender a chama no relacionamento</h2>\n                    <p>Como sair da rotina a dois? Experimente sete ideias para resgatar a intimidade no dia a dia, de pequenas surpresas a uma história em áudio em português.</p>\n                    <span class=\"post-cta\">Ler o artigo</span>\n                </div>\n            "
             },
             {
               "tag": "a",

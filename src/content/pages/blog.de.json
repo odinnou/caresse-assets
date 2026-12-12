@@ -168,6 +168,20 @@
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "headline": "3 Spiele für die Fernbeziehung per Chat oder Telefon",
+          "description": "Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung.",
+          "url": "https://caresse.app/de/blog/spiele-fuer-fernbeziehungen/",
+          "image": "https://caresse.app/og-image-en.png",
+          "datePublished": "2026-12-12",
+          "inLanguage": "de",
+          "author": {
+            "@type": "Organization",
+            "name": "Studio Mokuton",
+            "url": "https://mokuton.studio/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
           "headline": "Euer erstes gemeinsames Audioerlebnis, ohne Druck.",
           "description": "Audio gemeinsam vorschlagen, Vorlieben abstimmen und ohne Druck ausprobieren. Ein Leitfaden von kostenlosen Demos zur persönlichen Session.",
           "url": "https://caresse.app/de/blog/erstes-audioerlebnis-zu-zweit/",
@@ -628,6 +642,14 @@
           "prefix": "",
           "suffix": "",
           "items": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "/de/blog/spiele-fuer-fernbeziehungen/",
+                "class": "post-card"
+              },
+              "html": "<div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\"><span style=\"font-size:3rem;\" aria-hidden=\"true\">💌</span></div><div class=\"post-card-body\"><div class=\"post-meta\"><span>Erwachsene Paare · 2 Minuten Lesezeit</span></div><h2>3 Spiele für die Fernbeziehung per Chat oder Telefon</h2><p>Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung.</p><span class=\"post-cta\">Artikel lesen</span></div>"
+            },
             {
               "tag": "a",
               "attrs": {
