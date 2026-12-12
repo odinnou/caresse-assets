@@ -3,6 +3,7 @@ import '../styles/translations.css';
 import SeoHead from '../components/SeoHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import DownloadChoice from '../components/DownloadChoice.astro';
 import PageBlocks from '../components/PageBlocks.astro';
 import chrome from '../lib/chrome';
 import routes from '../data/routes.json';
@@ -23,5 +24,6 @@ const styles = import.meta.glob('../styles/*.css', { eager: true, query: '?raw',
     <PageBlocks blocks={page.blocks} locale={page.locale} />
     <Footer locale={page.locale} showWebApp={page.family !== 'home'} nodes={page.footer} attrs={page.footerAttrs} />
     {page.scripts.map((script) => <Fragment set:html={script} />)}
+    <DownloadChoice page={page} />
   </body>
 </html>
