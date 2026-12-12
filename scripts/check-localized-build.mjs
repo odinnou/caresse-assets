@@ -10,6 +10,10 @@ const pages = readdirSync('src/content/pages').filter((name) => name.endsWith('.
   .map((name) => json(join('src/content/pages', name)));
 const site = 'https://caresse.app';
 const stores = json('src/data/stores.json');
+const downloadLabels = {
+  fr: 'Télécharger maintenant', en: 'Download now', es: 'Descargar ahora',
+  pt: 'Baixar agora', de: 'Jetzt herunterladen',
+};
 function checkGermanAppStore(value, id) {
   if (typeof value !== 'string' || !value.startsWith('https://apps.apple.com/') || !value.includes('/id6758887086')) return;
   const url = new URL(value);
@@ -34,6 +38,10 @@ const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
 // Check the rendered output, including composed pages whose head order predates DE.
 for (const page of indexed) {
   const family = routes[page.family];
+  for (const link of elements(page.path, 'a')) {
+    if (!attrs(link).class?.split(/\s+/).some(name => ['cta-pink', 'cta-fire', 'hero-store-cta'].includes(name))) continue;
+    assert.equal(text(link).trim(), downloadLabels[page.locale], `${page.id}: inconsistent download label`);
+  }
   const links = elements(page.path, 'link').map(attrs);
   assert.equal(links.filter((link) => link.rel === 'canonical').length, 1, page.id);
   assert.equal(links.find((link) => link.rel === 'canonical').href, site + page.path, page.id);

@@ -1,2 +1,13 @@
 /* German compounds can otherwise widen the mobile layout viewport. */
 body.lang-de { overflow-wrap: anywhere; }
+
+/* Keep the download action wider than the web option in every language. */
+.store-controls, .cta-group { max-width: 100%; }
+.experience-layout > div { min-width: 0; }
+a:is(.cta-pink, .cta-fire, .hero-store-cta) {
+  box-sizing: border-box;
+  width: 320px;
+  max-width: 100%;
+  justify-content: center;
+  text-align: center;
+}
