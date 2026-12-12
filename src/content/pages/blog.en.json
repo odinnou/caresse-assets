@@ -166,6 +166,20 @@
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "headline": "3 long-distance couples games to play by text or phone",
+          "description": "Try three long-distance games for couples. Trade clues, plan a date or tell a story in voice notes. Play without video, even across time zones.",
+          "url": "https://caresse.app/en/blog/long-distance-couples-games/",
+          "image": "https://caresse.app/og-image-en.png",
+          "datePublished": "2026-12-12",
+          "inLanguage": "en",
+          "author": {
+            "@type": "Organization",
+            "name": "Studio Mokuton",
+            "url": "https://mokuton.studio/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
           "headline": "Your first intimate audio experience together, without pressure.",
           "description": "How to suggest intimate audio, agree on preferences and try listening together without pressure. A practical guide from free demos to personalized sessions.",
           "url": "https://caresse.app/en/blog/first-intimate-audio-experience-together/",
@@ -626,6 +640,14 @@
           "prefix": "",
           "suffix": "",
           "items": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "/en/blog/long-distance-couples-games/",
+                "class": "post-card"
+              },
+              "html": "<div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\"><span style=\"font-size:3rem;\" aria-hidden=\"true\">💌</span></div><div class=\"post-card-body\"><div class=\"post-meta\"><span>Adult couples · 2 min read</span></div><h2>3 long-distance couples games to play by text or phone</h2><p>Try three long-distance games for couples. Trade clues, plan a date or tell a story in voice notes. Play without video, even across time zones.</p><span class=\"post-cta\">Read the article</span></div>"
+            },
             {
               "tag": "a",
               "attrs": {

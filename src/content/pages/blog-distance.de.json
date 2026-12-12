@@ -1,0 +1,345 @@
+{
+  "id": "blog-distance.de",
+  "family": "blog-distance",
+  "locale": "de",
+  "path": "/de/blog/spiele-fuer-fernbeziehungen/",
+  "htmlAttrs": {
+    "lang": "de",
+    "data-analytics-variant": "blog-distance-v1"
+  },
+  "bodyAttrs": {
+    "class": "lang-de"
+  },
+  "title": "3 Spiele für die Fernbeziehung per Chat oder Telefon | Caresse",
+  "meta": [
+    {
+      "charset": "UTF-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "content": "Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung."
+    },
+    {
+      "name": "robots",
+      "content": "index, follow"
+    },
+    {
+      "name": "author",
+      "content": "Studio Mokuton"
+    },
+    {
+      "name": "theme-color",
+      "content": "#5D3D8C"
+    },
+    {
+      "name": "format-detection",
+      "content": "telephone=no"
+    },
+    {
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "property": "og:url",
+      "content": "https://caresse.app/de/blog/spiele-fuer-fernbeziehungen/"
+    },
+    {
+      "property": "og:site_name",
+      "content": "Caresse"
+    },
+    {
+      "property": "og:title",
+      "content": "3 Spiele für die Fernbeziehung per Chat oder Telefon | Caresse"
+    },
+    {
+      "property": "og:description",
+      "content": "Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung."
+    },
+    {
+      "property": "og:image",
+      "content": "https://caresse.app/og-image-en.png"
+    },
+    {
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "property": "og:image:alt",
+      "content": "3 Spiele für die Fernbeziehung per Chat oder Telefon | Caresse"
+    },
+    {
+      "property": "og:locale",
+      "content": "de_DE"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "pt_BR"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "fr_FR"
+    },
+    {
+      "property": "og:locale:alternate",
+      "content": "es_ES"
+    },
+    {
+      "name": "twitter:card",
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "content": "3 Spiele für die Fernbeziehung per Chat oder Telefon | Caresse"
+    },
+    {
+      "name": "twitter:description",
+      "content": "Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung."
+    },
+    {
+      "name": "twitter:image",
+      "content": "https://caresse.app/og-image-en.png"
+    },
+    {
+      "name": "twitter:image:alt",
+      "content": "3 Spiele für die Fernbeziehung per Chat oder Telefon | Caresse"
+    }
+  ],
+  "links": [
+    {
+      "rel": "icon",
+      "type": "image/x-icon",
+      "href": "/favicon.ico"
+    },
+    {
+      "rel": "icon",
+      "type": "image/png",
+      "sizes": "32x32",
+      "href": "/favicon-32.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "/apple-touch-icon.png"
+    },
+    {
+      "rel": "icon",
+      "type": "image/png",
+      "sizes": "192x192",
+      "href": "/favicon-192.png"
+    },
+    {
+      "rel": "sitemap",
+      "type": "application/xml",
+      "title": "Sitemap",
+      "href": "https://caresse.app/sitemap.xml"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://developer.apple.com"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://play.google.com"
+    },
+    {
+      "rel": "dns-prefetch",
+      "href": "https://mokuton.studio"
+    }
+  ],
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "3 Spiele für die Fernbeziehung per Chat oder Telefon",
+      "description": "Eine Erinnerung erraten, ein Wiedersehen planen und eine Geschichte erzählen. Drei Spiele für Paare auf Distanz, ohne Kamera und auch bei Zeitverschiebung.",
+      "url": "https://caresse.app/de/blog/spiele-fuer-fernbeziehungen/",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "inLanguage": "de",
+      "image": "https://caresse.app/og-image-en.png",
+      "author": {
+        "@type": "Organization",
+        "name": "Studio Mokuton",
+        "url": "https://mokuton.studio/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Studio Mokuton",
+        "url": "https://mokuton.studio/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://caresse.app/de/blog/spiele-fuer-fernbeziehungen/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": {
+        "block": "faq"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Caresse",
+          "item": "https://caresse.app/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://caresse.app/de/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Spiele für die Fernbeziehung",
+          "item": "https://caresse.app/de/blog/spiele-fuer-fernbeziehungen/"
+        }
+      ]
+    }
+  ],
+  "styles": [
+    "article-146693e5.css"
+  ],
+  "headScripts": [
+    "<script defer src=\"https://cloud.umami.is/script.js\" data-website-id=\"4a1be662-e78b-4d4e-8a5d-c5791756a46a\" data-domains=\"caresse.app\"></script>",
+    "<script defer src=\"/umami-store-tracking.js\"></script>",
+    "<script src=\"/mobile-store-cta.js\" defer></script>"
+  ],
+  "blocks": [
+    {
+      "type": "html",
+      "file": "blog-distance.de/00"
+    },
+    {
+      "type": "intro",
+      "attrs": {
+        "class": "article-hero"
+      },
+      "children": [
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "eyebrow"
+          },
+          "html": "Erwachsene Paare<span class=\"language-notice\"> Website auf Deutsch; App und Audio sind noch nicht auf Deutsch verfügbar.</span>"
+        },
+        {
+          "tag": "h1",
+          "attrs": {},
+          "html": "3 Spiele für die Fernbeziehung per Chat oder Telefon"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "article-meta"
+          },
+          "html": "2 Minuten Lesezeit"
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "article-intro"
+          },
+          "html": "„Soll ich dir von einer Erinnerung an uns erzählen oder unser nächstes Treffen erfinden?“ Schickt diese Frage zum Einstieg. Wenn ihr beide Lust habt, wählt das Spiel, für das ihr heute Zeit habt."
+        }
+      ]
+    },
+    {
+      "type": "markdown",
+      "file": "blog-distance.de/01"
+    },
+    {
+      "type": "faq",
+      "prefix": "<section class=\"faq\">\n        <div class=\"faq-inner\">\n            <p class=\"section-label\">Häufige Fragen</p>\n            <h2>Spiele für die Fernbeziehung</h2>\n            ",
+      "suffix": "\n        </div>\n    </section>",
+      "attrs": {
+        "class": "faq-list"
+      },
+      "items": [
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "Können wir Caresse an zwei Orten synchron hören?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "Die synchrone Wiedergabe auf zwei Geräten ist in Caresse noch nicht verfügbar. Spielt am Telefon oder im Chat und hebt euch das gemeinsame Hören für euer nächstes Treffen auf."
+            }
+          ]
+        },
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "Was tun bei Zeitverschiebung?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "Schickt den ersten Hinweis vor dem Schlafengehen und wartet mit dem nächsten auf eine Antwort. Vereinbart vorher, dass niemand sofort antworten muss."
+            }
+          ]
+        },
+        {
+          "attrs": {
+            "class": "faq-item"
+          },
+          "children": [
+            {
+              "tag": "h3",
+              "attrs": {},
+              "html": "Geht es auch ohne Sprachaufnahme?"
+            },
+            {
+              "tag": "p",
+              "attrs": {},
+              "html": "Erzählt die Geschichte am Telefon oder schreibt abwechselnd einen Satz. Besprecht, was privat bleibt, und fragt vor jeder Aufnahme um Erlaubnis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "file": "blog-distance.de/02"
+    }
+  ],
+  "footer": [
+    "footer.en.logo.de",
+    "footer.en.navigation.de",
+    "footer.en.links.de",
+    "footer.en.social.de",
+    "footer.en.copy.de"
+  ],
+  "scripts": [
+    "<script>\n        (function () {\n            if (/Android/i.test(navigator.userAgent)) {\n                var cta = document.getElementById('hero-cta');\n                if (cta) cta.href = \"https://play.google.com/store/apps/details?id=studio.mokuton.caresse\";\n            }\n        })();\n    </script>"
+  ],
+  "header": "header.en.de",
+  "footerAttrs": {},
+  "translationSource": "blog-distance.en"
+}

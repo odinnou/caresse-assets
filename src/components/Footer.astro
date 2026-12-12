@@ -1,8 +1,10 @@
 ---
+import WebAppOption from './WebAppOption.astro';
 import Element from './Element.astro';
 import chrome from '../lib/chrome';
-const { nodes, attrs } = Astro.props;
+const { nodes, attrs, locale, showWebApp = true } = Astro.props;
 ---
 <footer {...attrs}>
+  {showWebApp && <WebAppOption locale={locale} position="footer" />}
   {nodes.map((key) => <Element {...chrome[key]} />)}
 </footer>

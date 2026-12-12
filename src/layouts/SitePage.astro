@@ -21,7 +21,7 @@ const styles = import.meta.glob('../styles/*.css', { eager: true, query: '?raw',
     <Fragment set:html={page.beforeHeader ?? ''} />
     <Header data={chrome[page.header]} alternates={alternates} />
     <PageBlocks blocks={page.blocks} locale={page.locale} />
-    <Footer nodes={page.footer} attrs={page.footerAttrs} />
+    <Footer locale={page.locale} showWebApp={page.family !== 'home'} nodes={page.footer} attrs={page.footerAttrs} />
     {page.scripts.map((script) => <Fragment set:html={script} />)}
   </body>
 </html>

@@ -166,6 +166,20 @@
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "headline": "3 jeux de couple à distance par message ou au téléphone",
+          "description": "Un souvenir à deviner, un dilemme et un récit à deux voix. Trois jeux de couple à distance pour flirter sans caméra, même avec un décalage horaire.",
+          "url": "https://caresse.app/blog/jeux-couple-a-distance/",
+          "image": "https://caresse.app/og-image-fr.png",
+          "datePublished": "2026-12-12",
+          "inLanguage": "fr",
+          "author": {
+            "@type": "Organization",
+            "name": "Studio Mokuton",
+            "url": "https://mokuton.studio/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
           "headline": "Votre première expérience audio intime à deux, sans pression.",
           "description": "Comment proposer une première écoute intime à deux, choisir vos préférences et essayer sans pression. Un guide pratique, de la démo à la session personnalisée.",
           "url": "https://caresse.app/blog/premiere-experience-audio-intime-couple/",
@@ -626,6 +640,14 @@
           "prefix": "",
           "suffix": "",
           "items": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "/blog/jeux-couple-a-distance/",
+                "class": "post-card"
+              },
+              "html": "<div class=\"post-card-img\" style=\"background:var(--grad-primary);display:flex;align-items:center;justify-content:center;\"><span style=\"font-size:3rem;\" aria-hidden=\"true\">💌</span></div><div class=\"post-card-body\"><div class=\"post-meta\"><span>Couple adulte · 2 min de lecture</span></div><h2>3 jeux de couple à distance par message ou au téléphone</h2><p>Un souvenir à deviner, un dilemme et un récit à deux voix. Trois jeux de couple à distance pour flirter sans caméra, même avec un décalage horaire.</p><span class=\"post-cta\">Lire l’article</span></div>"
+            },
             {
               "tag": "a",
               "attrs": {
