@@ -526,7 +526,7 @@
           "attrs": {
             "class": "cta-group"
           },
-          "html": "\n            <a href=\"https://apps.apple.com/es/app/caresse/id6758887086?l=es-ES\" id=\"hero-cta\" class=\"cta-pink\" data-store-auto data-cta-position=\"hero\" target=\"_blank\" rel=\"noopener\">\n                <span>Descargar gratis</span>\n                </a>\n        "
+          "html": "\n            <a href=\"https://apps.apple.com/es/app/caresse/id6758887086?l=es-ES\" id=\"hero-cta\" class=\"cta-pink\" data-store-auto data-cta-position=\"hero\" target=\"_blank\" rel=\"noopener\">\n                <span>Descargar ahora</span>\n                </a>\n        "
         },
         {
           "tag": "p",
@@ -663,7 +663,7 @@
                 "target": "_blank",
                 "rel": "noopener"
               },
-              "html": "Descargar gratis"
+              "html": "Descargar ahora"
             }
           ]
         }

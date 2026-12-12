@@ -86,6 +86,7 @@ def main():
         )
         for profile, settings in PROFILES:
             context = browser.new_context(service_workers="block", **settings)
+            download_widths = set()
             context.route("**/*", intercept)
             tab = context.new_page()
             errors = []
@@ -101,8 +102,12 @@ def main():
                 assert not errors, (path, errors)
                 store = "play.google.com" if profile == "android" else "apps.apple.com"
                 primary = tab.locator("#hero-cta")
+                download_width = primary.evaluate("link => link.offsetWidth")
+                download_widths.add(download_width)
                 web = tab.locator("#download-choice").count() > 0
                 if web:
+                    web_width = tab.locator(".hero .web-app-option a").evaluate("link => link.offsetWidth")
+                    assert 0 < web_width < download_width, (path, profile, web_width, download_width)
                     for region in [".hero", ".cta-section", ".mobile-store-cta"]:
                         option = tab.locator(region + " .web-app-option a")
                         assert option.count() == 1 and option.get_attribute("href") == "https://web.caresse.app/", (path, region)
@@ -135,6 +140,7 @@ def main():
                 if locale == "fr" and profile in ["desktop", "android"]:
                     tab.locator(".step-detail-card").first.screenshot(path=str(ARTIFACTS / f"step-{profile}.png"))
                 checked += 1
+            assert len(download_widths) == 1, (profile, "download width varies by language", download_widths)
             context.close()
         browser.close()
     print(f"How it works: {checked} page/profile checks passed; screenshot proportions, responsive steps and store links verified locally.")
