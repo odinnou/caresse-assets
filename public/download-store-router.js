@@ -7,7 +7,8 @@
     var isAndroid = /Android/i.test(userAgent);
     var isIOS = /iPhone|iPad|iPod/i.test(userAgent) ||
         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (!isAndroid && !isIOS) return;
+    var isMac = /Macintosh|Mac OS X/i.test(userAgent) || (!userAgent && /^Mac/.test(navigator.platform));
+    if (!isAndroid && !isIOS && !isMac) return;
 
     var iosLink = document.getElementById('ios-link');
     var androidLink = document.getElementById('android-link');
